@@ -6,7 +6,7 @@
 
 <details>
 <summary><picture><img align="middle" src="assets/retro/row-jobseek.svg" width="600" alt="JOBSEEK"></picture></summary>
-<p align="center"><a href="https://github.com/abhi-v-10/JobSeek"><img src="assets/retro/win-jobseek.svg" width="560" alt="JOBSEEK: Job portal with search, applications and messaging, plus SeekBot, a FastAPI career agent. Open repository."></a></p>
+<p align="center"><a href="https://github.com/abhi-v-10/JobSeek"><img src="assets/retro/win-jobseek.svg" width="560" alt="JOBSEEK: Job portal with search, applications and messaging, plus SeekBot, a FastAPI career agent. Open repository."></a><br><a href="https://jobseek-topaz.vercel.app">JOBSEEK live demo ↗</a></p>
 </details>
 
 <details>
@@ -31,7 +31,7 @@
 
 <details>
 <summary><picture><img align="middle" src="assets/retro/row-scholaroid.svg" width="600" alt="SCHOLAROID"></picture></summary>
-<p align="center"><a href="https://github.com/abhi-v-10/Scholaroid"><img src="assets/retro/win-scholaroid.svg" width="560" alt="SCHOLAROID: School management with dashboards for admins, teachers, students and parents. Open repository."></a></p>
+<p align="center"><a href="https://github.com/abhi-v-10/Scholaroid"><img src="assets/retro/win-scholaroid.svg" width="560" alt="SCHOLAROID: School management with dashboards for admins, teachers, students and parents. Open repository."></a><br><a href="https://scholaroid-lms.vercel.app">SCHOLAROID live demo ↗</a></p>
 </details>
 
 </div>
@@ -46,6 +46,6 @@
 
 <p align="center"><img src="assets/retro/h-contact.svg" width="700" alt="Contact"></p>
 
-<p align="center"><a href="https://github.com/abhi-v-10"><img src="assets/retro/btn-github.svg" alt="GITHUB"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/abhishyanth-v"><img src="assets/retro/btn-linkedin.svg" alt="LINKEDIN"></a>&nbsp;&nbsp;<a href="https://abhi-ai-portfolio.lovable.app/"><img src="assets/retro/btn-portfolio.svg" alt="PORTFOLIO"></a>&nbsp;&nbsp;<a href="mailto:v.abhishyanth118@gmail.com"><img src="assets/retro/btn-email.svg" alt="EMAIL"></a></p>
+<p align="center"><a href="https://github.com/abhi-v-10"><img src="assets/retro/btn-github.svg" alt="GITHUB"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/abhishyanth-v"><img src="assets/retro/btn-linkedin.svg" alt="LINKEDIN"></a>&nbsp;&nbsp;<a href="https://abhishyanth.xyz"><img src="assets/retro/btn-portfolio.svg" alt="PORTFOLIO"></a>&nbsp;&nbsp;<a href="mailto:v.abhishyanth118@gmail.com"><img src="assets/retro/btn-email.svg" alt="EMAIL"></a></p>
 
 <br>

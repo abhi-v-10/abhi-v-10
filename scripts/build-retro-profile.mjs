@@ -114,12 +114,12 @@ const heading = (cmd) => svg(700, 132, cmd,
 
 // ---------- projects ----------
 const PROJECTS = [
-  ["jobseek", "JOBSEEK", "#2F6F5E", ["Job portal with search, applications and messaging,", "plus SeekBot, a FastAPI career agent."], "React · TypeScript · DRF · FastAPI", "https://github.com/abhi-v-10/JobSeek"],
+  ["jobseek", "JOBSEEK", "#2F6F5E", ["Job portal with search, applications and messaging,", "plus SeekBot, a FastAPI career agent."], "React · TypeScript · DRF · FastAPI", "https://github.com/abhi-v-10/JobSeek", "https://jobseek-topaz.vercel.app"],
   ["winios", "WINIOS", "#7A4040", ["Private clipboard between a Windows PC and an", "iPhone: text and images, tray app and Shortcuts."], "Rust · Windows · iOS Shortcuts · Tailscale", "https://github.com/abhi-v-10/WiniOS"],
   ["qpgen", "QP-GEN", "#B4553C", ["AI-native, CBSE-compliant question-paper", "generator. Team project."], "Django · Next.js · pgvector · OpenAI", "https://github.com/Paardhu22/qp-gen"],
   ["iris", "IRIS", "#3E5A8C", ["Reads invoices and receipts with OCR", "and builds a spending dashboard."], "Python · Flask · Tesseract · OpenCV", "https://github.com/abhi-v-10/IRIS", "https://iris-invoice.vercel.app"],
   ["eli5", "ELI5", "#A87A22", ["Chrome extension that rewrites hard text", "in plain words."], "Manifest V3 · FastAPI · Tesseract.js", "https://github.com/abhi-v-10/eli5"],
-  ["scholaroid", "SCHOLAROID", "#6B4C7A", ["School management with dashboards for admins,", "teachers, students and parents."], "Django · PostgreSQL · Google OAuth2", "https://github.com/abhi-v-10/Scholaroid"],
+  ["scholaroid", "SCHOLAROID", "#6B4C7A", ["School management with dashboards for admins,", "teachers, students and parents."], "Django · PostgreSQL · Google OAuth2", "https://github.com/abhi-v-10/Scholaroid", "https://scholaroid-lms.vercel.app"],
 ];
 const folderRow = ([, name, color, , stack]) => svg(640, 74, `${name} folder`,
   rect(8, 14, 628, 52, "#00000033") + rect(2, 8, 628, 52, C.paper, 0, line) +
@@ -172,7 +172,7 @@ function disks() {
 const BUTTONS = [
   ["github", "GITHUB", "https://github.com/abhi-v-10"],
   ["linkedin", "LINKEDIN", "https://www.linkedin.com/in/abhishyanth-v"],
-  ["portfolio", "PORTFOLIO", "https://abhi-ai-portfolio.lovable.app/"],
+  ["portfolio", "PORTFOLIO", "https://abhishyanth.xyz"],
   ["email", "EMAIL", "mailto:v.abhishyanth118@gmail.com"],
 ];
 const button = (label) => {
@@ -200,7 +200,7 @@ const center = (inner) => `<p align="center">${inner}</p>`;
 // <picture> stops GitHub from turning the folder image into a link, so a click opens the folder
 const project = (p) => `<details>
 <summary><picture>${img(`row-${p[0]}`, p[1], 600).replace("<img ", `<img align="middle" `)}</picture></summary>
-<p align="center"><a href="${p[5]}">${img(`win-${p[0]}`, `${p[1]}: ${p[3].join(" ")} Open repository.`, 560)}</a>${p[6] ? `<br><a href="${p[6]}">IRIS live demo ↗</a>` : ""}</p>
+<p align="center"><a href="${p[5]}">${img(`win-${p[0]}`, `${p[1]}: ${p[3].join(" ")} Open repository.`, 560)}</a>${p[6] ? `<br><a href="${p[6]}">${p[1]} live demo ↗</a>` : ""}</p>
 </details>`;
 const readme = [
   center(img("hero", "Retro computer running whoami: Abhishyanth Vemula, AI backend developer. Python, Django, FastAPI. B.Tech CSE 2024 to 2028, GPA 9.3. AI Backend Intern at Nestafar. Open to internships and roles.", 480)),
