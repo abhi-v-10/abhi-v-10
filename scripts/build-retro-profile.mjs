@@ -117,7 +117,7 @@ const PROJECTS = [
   ["jobseek", "JOBSEEK", "#2F6F5E", ["Job portal with search, applications and messaging,", "plus SeekBot, a FastAPI career agent."], "React · TypeScript · DRF · FastAPI", "https://github.com/abhi-v-10/JobSeek"],
   ["winios", "WINIOS", "#7A4040", ["Private clipboard between a Windows PC and an", "iPhone: text and images, tray app and Shortcuts."], "Rust · Windows · iOS Shortcuts · Tailscale", "https://github.com/abhi-v-10/WiniOS"],
   ["qpgen", "QP-GEN", "#B4553C", ["AI-native, CBSE-compliant question-paper", "generator. Team project."], "Django · Next.js · pgvector · OpenAI", "https://github.com/Paardhu22/qp-gen"],
-  ["iris", "IRIS", "#3E5A8C", ["Reads invoices and receipts with OCR", "and builds a spending dashboard."], "Python · Flask · Tesseract · OpenCV", "https://github.com/abhi-v-10/IRIS", "https://iris-amdd.onrender.com"],
+  ["iris", "IRIS", "#3E5A8C", ["Reads invoices and receipts with OCR", "and builds a spending dashboard."], "Python · Flask · Tesseract · OpenCV", "https://github.com/abhi-v-10/IRIS", "https://iris-invoice.vercel.app"],
   ["eli5", "ELI5", "#A87A22", ["Chrome extension that rewrites hard text", "in plain words."], "Manifest V3 · FastAPI · Tesseract.js", "https://github.com/abhi-v-10/eli5"],
   ["scholaroid", "SCHOLAROID", "#6B4C7A", ["School management with dashboards for admins,", "teachers, students and parents."], "Django · PostgreSQL · Google OAuth2", "https://github.com/abhi-v-10/Scholaroid"],
 ];

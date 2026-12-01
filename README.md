@@ -21,7 +21,7 @@
 
 <details>
 <summary><picture><img align="middle" src="assets/retro/row-iris.svg" width="600" alt="IRIS"></picture></summary>
-<p align="center"><a href="https://github.com/abhi-v-10/IRIS"><img src="assets/retro/win-iris.svg" width="560" alt="IRIS: Reads invoices and receipts with OCR and builds a spending dashboard. Open repository."></a><br><a href="https://iris-amdd.onrender.com">IRIS live demo ↗</a></p>
+<p align="center"><a href="https://github.com/abhi-v-10/IRIS"><img src="assets/retro/win-iris.svg" width="560" alt="IRIS: Reads invoices and receipts with OCR and builds a spending dashboard. Open repository."></a><br><a href="https://iris-invoice.vercel.app">IRIS live demo ↗</a></p>
 </details>
 
 <details>
