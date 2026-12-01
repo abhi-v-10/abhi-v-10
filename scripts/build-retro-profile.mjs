@@ -199,7 +199,7 @@ const img = (f, alt, width) => `<img src="assets/retro/${f}.svg"${width ? ` widt
 const center = (inner) => `<p align="center">${inner}</p>`;
 // <picture> stops GitHub from turning the folder image into a link, so a click opens the folder
 const project = (p) => `<details>
-<summary><picture>${img(`row-${p[0]}`, p[1], 600)}</picture></summary>
+<summary><picture>${img(`row-${p[0]}`, p[1], 600).replace("<img ", `<img align="middle" `)}</picture></summary>
 <p align="center"><a href="${p[5]}">${img(`win-${p[0]}`, `${p[1]}: ${p[3].join(" ")} Open repository.`, 560)}</a>${p[6] ? `<br><a href="${p[6]}">IRIS live demo ↗</a>` : ""}</p>
 </details>`;
 const readme = [

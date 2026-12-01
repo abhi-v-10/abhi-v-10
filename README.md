@@ -5,32 +5,32 @@
 <div align="center">
 
 <details>
-<summary><picture><img src="assets/retro/row-jobseek.svg" width="600" alt="JOBSEEK"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-jobseek.svg" width="600" alt="JOBSEEK"></picture></summary>
 <p align="center"><a href="https://github.com/abhi-v-10/JobSeek"><img src="assets/retro/win-jobseek.svg" width="560" alt="JOBSEEK: Job portal with search, applications and messaging, plus SeekBot, a FastAPI career agent. Open repository."></a></p>
 </details>
 
 <details>
-<summary><picture><img src="assets/retro/row-qpgen.svg" width="600" alt="QP-GEN"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-qpgen.svg" width="600" alt="QP-GEN"></picture></summary>
 <p align="center"><a href="https://github.com/Paardhu22/qp-gen"><img src="assets/retro/win-qpgen.svg" width="560" alt="QP-GEN: AI-native, CBSE-compliant question-paper generator. Team project. Open repository."></a></p>
 </details>
 
 <details>
-<summary><picture><img src="assets/retro/row-iris.svg" width="600" alt="IRIS"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-iris.svg" width="600" alt="IRIS"></picture></summary>
 <p align="center"><a href="https://github.com/abhi-v-10/IRIS"><img src="assets/retro/win-iris.svg" width="560" alt="IRIS: Reads invoices and receipts with OCR and builds a spending dashboard. Open repository."></a><br><a href="https://iris-amdd.onrender.com">IRIS live demo ↗</a></p>
 </details>
 
 <details>
-<summary><picture><img src="assets/retro/row-eli5.svg" width="600" alt="ELI5"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-eli5.svg" width="600" alt="ELI5"></picture></summary>
 <p align="center"><a href="https://github.com/abhi-v-10/eli5"><img src="assets/retro/win-eli5.svg" width="560" alt="ELI5: Chrome extension that rewrites hard text in plain words. Open repository."></a></p>
 </details>
 
 <details>
-<summary><picture><img src="assets/retro/row-scholaroid.svg" width="600" alt="SCHOLAROID"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-scholaroid.svg" width="600" alt="SCHOLAROID"></picture></summary>
 <p align="center"><a href="https://github.com/abhi-v-10/Scholaroid"><img src="assets/retro/win-scholaroid.svg" width="560" alt="SCHOLAROID: School management with dashboards for admins, teachers, students and parents. Open repository."></a></p>
 </details>
 
 <details>
-<summary><picture><img src="assets/retro/row-moviedb.svg" width="600" alt="MOVIEDB"></picture></summary>
+<summary><picture><img align="middle" src="assets/retro/row-moviedb.svg" width="600" alt="MOVIEDB"></picture></summary>
 <p align="center"><a href="https://github.com/abhi-v-10/MovieDB"><img src="assets/retro/win-moviedb.svg" width="560" alt="MOVIEDB: Movies, watchlists, Stripe premium and a Gemini assistant. Open repository."></a></p>
 </details>
 
