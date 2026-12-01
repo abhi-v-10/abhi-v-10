@@ -115,11 +115,11 @@ const heading = (cmd) => svg(700, 132, cmd,
 // ---------- projects ----------
 const PROJECTS = [
   ["jobseek", "JOBSEEK", "#2F6F5E", ["Job portal with search, applications and messaging,", "plus SeekBot, a FastAPI career agent."], "React · TypeScript · DRF · FastAPI", "https://github.com/abhi-v-10/JobSeek"],
+  ["winios", "WINIOS", "#7A4040", ["Private clipboard between a Windows PC and an", "iPhone: text and images, tray app and Shortcuts."], "Rust · Windows · iOS Shortcuts · Tailscale", "https://github.com/abhi-v-10/WiniOS"],
   ["qpgen", "QP-GEN", "#B4553C", ["AI-native, CBSE-compliant question-paper", "generator. Team project."], "Django · Next.js · pgvector · OpenAI", "https://github.com/Paardhu22/qp-gen"],
   ["iris", "IRIS", "#3E5A8C", ["Reads invoices and receipts with OCR", "and builds a spending dashboard."], "Python · Flask · Tesseract · OpenCV", "https://github.com/abhi-v-10/IRIS", "https://iris-amdd.onrender.com"],
   ["eli5", "ELI5", "#A87A22", ["Chrome extension that rewrites hard text", "in plain words."], "Manifest V3 · FastAPI · Tesseract.js", "https://github.com/abhi-v-10/eli5"],
   ["scholaroid", "SCHOLAROID", "#6B4C7A", ["School management with dashboards for admins,", "teachers, students and parents."], "Django · PostgreSQL · Google OAuth2", "https://github.com/abhi-v-10/Scholaroid"],
-  ["moviedb", "MOVIEDB", "#7A4040", ["Movies, watchlists, Stripe premium", "and a Gemini assistant."], "Django · Stripe · Gemini · JWT", "https://github.com/abhi-v-10/MovieDB"],
 ];
 const folderRow = ([, name, color, , stack]) => svg(640, 74, `${name} folder`,
   rect(8, 14, 628, 52, "#00000033") + rect(2, 8, 628, 52, C.paper, 0, line) +
@@ -132,7 +132,7 @@ const projectWindow = ([, name, color, desc, stack]) => svg(640, 300, `${name}. 
 
 // ---------- tech stack: one floppy disk per category ----------
 const DISKS = [
-  ["LANGUAGES", "#3E5A8C", ["Python", "JavaScript", "TypeScript", "C++", "C"]],
+  ["LANGUAGES", "#3E5A8C", ["Python", "JavaScript", "TypeScript", "Rust", "C++", "C"]],
   ["BACKEND", "#2F6F5E", ["Django · DRF", "FastAPI · Flask", "FastMCP", "Node · Express", "Celery · JWT"]],
   ["AI", "#B4553C", ["OpenAI", "Gemini", "Claude", "Pydantic", "Retrieval"]],
   ["FRONTEND", "#A87A22", ["React", "Vite", "Tailwind CSS", "HTML · CSS", "Three.js"]],

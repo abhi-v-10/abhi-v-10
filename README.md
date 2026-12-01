@@ -10,6 +10,11 @@
 </details>
 
 <details>
+<summary><picture><img align="middle" src="assets/retro/row-winios.svg" width="600" alt="WINIOS"></picture></summary>
+<p align="center"><a href="https://github.com/abhi-v-10/WiniOS"><img src="assets/retro/win-winios.svg" width="560" alt="WINIOS: Private clipboard between a Windows PC and an iPhone: text and images, tray app and Shortcuts. Open repository."></a></p>
+</details>
+
+<details>
 <summary><picture><img align="middle" src="assets/retro/row-qpgen.svg" width="600" alt="QP-GEN"></picture></summary>
 <p align="center"><a href="https://github.com/Paardhu22/qp-gen"><img src="assets/retro/win-qpgen.svg" width="560" alt="QP-GEN: AI-native, CBSE-compliant question-paper generator. Team project. Open repository."></a></p>
 </details>
@@ -29,16 +34,11 @@
 <p align="center"><a href="https://github.com/abhi-v-10/Scholaroid"><img src="assets/retro/win-scholaroid.svg" width="560" alt="SCHOLAROID: School management with dashboards for admins, teachers, students and parents. Open repository."></a></p>
 </details>
 
-<details>
-<summary><picture><img align="middle" src="assets/retro/row-moviedb.svg" width="600" alt="MOVIEDB"></picture></summary>
-<p align="center"><a href="https://github.com/abhi-v-10/MovieDB"><img src="assets/retro/win-moviedb.svg" width="560" alt="MOVIEDB: Movies, watchlists, Stripe premium and a Gemini assistant. Open repository."></a></p>
-</details>
-
 </div>
 
 <p align="center"><img src="assets/retro/h-stack.svg" width="700" alt="Tech stack"></p>
 
-<p align="center"><img src="assets/retro/disks.svg" width="540" alt="Tech stack. LANGUAGES: Python, JavaScript, TypeScript, C++, C. BACKEND: Django · DRF, FastAPI · Flask, FastMCP, Node · Express, Celery · JWT. AI: OpenAI, Gemini, Claude, Pydantic, Retrieval. FRONTEND: React, Vite, Tailwind CSS, HTML · CSS, Three.js. DATA: PostgreSQL, pgvector, MongoDB, SQLite, Redis. TOOLS: Git, GitHub Actions, Linux, WebGL, Blender"></p>
+<p align="center"><img src="assets/retro/disks.svg" width="540" alt="Tech stack. LANGUAGES: Python, JavaScript, TypeScript, Rust, C++, C. BACKEND: Django · DRF, FastAPI · Flask, FastMCP, Node · Express, Celery · JWT. AI: OpenAI, Gemini, Claude, Pydantic, Retrieval. FRONTEND: React, Vite, Tailwind CSS, HTML · CSS, Three.js. DATA: PostgreSQL, pgvector, MongoDB, SQLite, Redis. TOOLS: Git, GitHub Actions, Linux, WebGL, Blender"></p>
 
 <p align="center"><img src="assets/retro/h-activity.svg" width="700" alt="Activity"></p>
 
